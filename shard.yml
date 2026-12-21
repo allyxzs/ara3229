@@ -1,0 +1,10 @@
+name: ara3229
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Jewelry Quote Builder — builds an honest jewelry quote from materials, bench time and margin (ARA 3229, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3229:
+    main: src/main.cr
